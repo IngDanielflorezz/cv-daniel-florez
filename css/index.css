@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: grey;
+    
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    color: #000;
+    background-color: #fff;
+}
+
+.hoja {
+    max-width: 800px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/*  ENCABEZADO  */
+.nombre {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.contacto {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #000;
+}
+
+.perfil-texto {
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+/*  TÍTULOS  */
+.titulo-seccion {
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    font-size: 0.95rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+    margin-top: 8px;
+}
+
+/*  EXPERIENCIA / FORMACIÓN  */
+.cargo {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.empresa {
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.fecha {
+    font-size: 0.9rem;
+    white-space: nowrap; /* evita que la fecha se parta en dos líneas */
+}
+
+.lista-simple {
+    list-style: disc;
+    padding-left: 20px;
+    font-size: 0.95rem;
+}
+
+.lista-simple li {
+    margin-bottom: 4px;
+}
+
+/*  PROYECTOS  */
+
+.proyecto-card {
+    border: 1px solid #000;
+}
+
+.enlace-proyecto {
+    color: #000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.enlace-proyecto:hover {
+    color: #555;
+}
